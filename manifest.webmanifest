@@ -1,0 +1,16 @@
+{
+  "name": "易用自檢通 AccessCheck HK",
+  "short_name": "AccessCheck",
+  "description": "網站無障礙自檢：本機檢查、唔上傳、冇廣告、開源",
+  "lang": "zh-Hant-HK",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#f4f8f6",
+  "theme_color": "#0b4f4a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
