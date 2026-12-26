@@ -1,1 +1,1 @@
-{ "version": "1.0.0", "released": "2026-12-21" }
+{ "version": "1.1.0", "released": "2026-12-26", "url": "https://github.com/matthewksc1219/accesscheck-hk", "notes": { "zh-Hant": "新增 CSS 樣式對比估算同渲染後 HTML 引導", "zh-Hans": "新增 CSS 样式对比估算与渲染后 HTML 引导", "en": "CSS style contrast estimate and rendered-HTML guide" } }

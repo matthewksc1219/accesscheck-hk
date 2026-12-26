@@ -38,6 +38,16 @@ ok(!rules('<p style="color:#000;background-color:#fff">x</p>').has('contrast-inl
   'inline 高對比唔誤報');
 ok(rules('<button style="width:16px;height:16px">x</button>').has('target-small'), '細目標被捉');
 ok(rules('<p style="font-size:10px">x</p>').has('font-small'), '細字被捉');
+ok(rules('<style>.a{color:#999;background-color:#fff}</style><p class="a">x</p>').has('contrast-css'),
+  'CSS 規則低對比被捉');
+ok(!rules('<style>.a{color:#000;background:#fff}</style><p class="a">x</p>').has('contrast-css'),
+  'CSS 規則高對比唔誤報');
+ok(!rules('<style>.a{color:#999}</style><p class="a">x</p>').has('contrast-css'),
+  'CSS 只有文字色唔估背景、唔誤報');
+ok(rules('<style>.a{font-size:10px}</style><p class="a">x</p>').has('font-small'),
+  'CSS 細字被捉');
+ok(badRules.has('contrast-css') && badRules.has('font-small'), '問題範例捉到 CSS 對比同細字');
+ok(!rules(AC.SAMPLE_GOOD).has('contrast-css'), '良好範例 CSS 對比唔誤報');
 
 /* 安全：script 唔執行、證據 escape */
 global.__pwned = false;

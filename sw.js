@@ -1,5 +1,5 @@
 /* AccessCheck HK service worker：首次開啟需要網絡，之後快取基本檔案可離線重開 */
-var CACHE = 'accesscheck-v1.0.0';
+var CACHE = 'accesscheck-v1.1.0';
 var ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'checker.js', 'i18n.js',
   'icon.svg', 'manifest.webmanifest', 'version.json'];
 self.addEventListener('install', function (e) {

@@ -16,7 +16,7 @@ never uploaded.** No ads, no trackers, no account, free for everyone, MIT.
 1. **Add a page** — paste HTML, upload an `.html` file, or fetch a public URL
    (CORS, sign-in, bot protection or JavaScript rendering can make fetching
    fail; no fake results are shown — paste or upload instead).
-2. **Run the check** — 34 automated rule types, each with severity, WCAG 2.2
+2. **Run the check** — 35 automated rule types, each with severity, WCAG 2.2
    criterion, evidence and a concrete fix.
 3. **Fix the top 3 first** — Simple mode with large text and buttons;
    Advanced mode adds full filtering, a manual checklist, a contrast

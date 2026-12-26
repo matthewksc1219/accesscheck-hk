@@ -101,3 +101,5 @@ body.reduce-motion *{animation:none!important;transition:none!important}
 @media print{.topbar,.tabs,.a11y-toggles,#updateBar,.btn,footer{display:none!important}
 body{background:#fff;color:#000}.card{border:0;padding:.4rem 0}
 body.mode-simple .advanced-only{display:block!important}}
+
+.dom-guide{margin:12px 0}.dom-guide summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:600;padding:8px 4px}.dom-guide p{margin:4px 0 8px}

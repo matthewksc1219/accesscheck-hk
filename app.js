@@ -1,7 +1,7 @@
-/* 易用自檢通 AccessCheck HK v1.0.0 — 本機運作，唔上傳被檢內容 */
+/* 易用自檢通 AccessCheck HK v1.1.0 — 本機運作，唔上傳被檢內容 */
 (function(){
 'use strict';
-var VERSION='1.0.0', MAX_BYTES=2*1024*1024;
+var VERSION='1.1.0', MAX_BYTES=2*1024*1024;
 var $=function(id){return document.getElementById(id);};
 var state={lang:localStorage.getItem('ac-lang')||'zh-Hant',
   mode:localStorage.getItem('ac-mode')||'simple',
